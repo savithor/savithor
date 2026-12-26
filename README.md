@@ -1,6 +1,6 @@
 <p align="center"><a href="https://savithor.ir"><img src="assets/header.webp" width="812" alt="Savithor: Amir Eisaei, React developer"></a></p>
 
-<p align="center"><picture><source media="(max-width: 767px)" srcset="assets/text-about-small.webp"><img src="assets/text-about.webp" width="820" alt="I build web apps, browser games and Chrome extensions with React and TypeScript, in English and in Persian (right to left). I'm based in Gorgan, Iran, I work remotely, and I'm available for new projects."></picture></p>
+<p align="center"><picture><source media="(max-width: 767px)" srcset="assets/text-bio-small.webp"><img src="assets/text-bio.webp" width="820" alt="I design and build complete products with React and TypeScript: web apps, browser games and Chrome extensions. I care about clear design, smooth motion and code that stays easy to change. I work remotely from Gorgan, Iran, for English and Persian audiences. Open to new projects."></picture></p>
 
 <p align="center">
 <a href="https://savithor.ir"><img src="assets/link-site.webp" width="150" alt="savithor.ir"></a>
