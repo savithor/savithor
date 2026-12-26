@@ -9,18 +9,18 @@
 <a href="https://www.instagram.com/savithordev/"><img src="assets/link-instagram.webp" width="150" alt="Instagram"></a>
 </p>
 
-<h3 align="center"><picture><source media="(max-width: 767px)" srcset="assets/text-projects-small.webp"><img src="assets/text-projects.webp" width="820" alt="Projects. Most of my code is in private repositories, but you can try every project here: click a card to open it."></picture></h3>
+<h3 align="center"><picture><source media="(max-width: 767px)" srcset="assets/text-work-small.webp"><img src="assets/text-work.webp" width="820" alt="Projects. Selected products I designed and built from start to finish. The code is private, but every card opens the real product, live or ready to download."></picture></h3>
 
 <p align="center">
-<a href="https://an1me.ir"><img src="assets/project-an1me.webp" width="408" alt="An1me Verse: anime characters, wallpapers and news, plus a turn-based battle game with 62 fighters. React 19, TypeScript, Zustand, PWA."></a>
-<a href="https://netscope.savithor.ir"><img src="assets/project-netscope.webp" width="408" alt="NetScope: a network dashboard with live latency, speed tests and history. React, Vite, Recharts, Vitest."></a>
-<a href="https://owl.savithor.ir"><img src="assets/project-owl.webp" width="408" alt="OWL: a Chrome extension that gives you a calm New Tab page, with themes, wallpapers and 30+ fonts. React, TypeScript, Manifest V3."></a>
-<a href="https://linkspace.savithor.ir"><img src="assets/project-linkspace.webp" width="408" alt="LinkSpace: a bookmark manager for Chrome that keeps everything on your own device. React, TypeScript, Manifest V3, Dexie."></a>
-<a href="https://keyvault.savithor.ir"><img src="assets/project-keyvault.webp" width="408" alt="KeyVault: an offline password manager. Your vault is encrypted in the browser. React, TypeScript, Web Crypto, Argon2id."></a>
-<a href="https://github.com/savithor/TDM-Releases/releases/latest"><img src="assets/project-tdm.webp" width="408" alt="Thunder Download Manager: a download manager for Windows, with video, torrents and a Chrome extension. Electron, JavaScript, Manifest V3."></a>
+<a href="https://an1me.ir"><img src="assets/work-an1me.webp" width="408" alt="An1me Verse: an anime hub with a full turn-based battle game: 62 fighters, four modes, works offline. React 19, TypeScript, Zustand, PWA."></a>
+<a href="https://netscope.savithor.ir"><img src="assets/work-netscope.webp" width="408" alt="NetScope: network monitoring in the browser: live latency, speed tests and a full test history. React, Vite, Recharts, Vitest."></a>
+<a href="https://owl.savithor.ir"><img src="assets/work-owl.webp" width="408" alt="OWL: turns Chrome’s New Tab into a calm, personal page, with ten themes and 30+ fonts. React, TypeScript, Manifest V3."></a>
+<a href="https://linkspace.savithor.ir"><img src="assets/work-linkspace.webp" width="408" alt="LinkSpace: a private bookmark library for Chrome. Holds 10,000 bookmarks, with no account needed. React, TypeScript, Manifest V3, Dexie."></a>
+<a href="https://keyvault.savithor.ir"><img src="assets/work-keyvault.webp" width="408" alt="KeyVault: an offline password manager that encrypts your vault on your device. No account, no server. React, TypeScript, Web Crypto, Argon2id."></a>
+<a href="https://github.com/savithor/TDM-Releases/releases/latest"><img src="assets/work-tdm.webp" width="408" alt="Thunder Download Manager: a Windows download manager for files, video and torrents, linked to Chrome by an extension. Electron, JavaScript, Manifest V3."></a>
 </p>
 
-<p align="center"><a href="https://savithor.ir/projects"><picture><source media="(max-width: 767px)" srcset="assets/text-more-small.webp"><img src="assets/text-more.webp" width="820" alt="More projects, with screenshots and videos, are at savithor.ir/projects"></picture></a></p>
+<p align="center"><a href="https://savithor.ir/projects"><picture><source media="(max-width: 767px)" srcset="assets/text-all-small.webp"><img src="assets/text-all.webp" width="820" alt="See more projects, with screenshots and videos, at savithor.ir/projects"></picture></a></p>
 
 <h3 align="center"><picture><source media="(max-width: 767px)" srcset="assets/text-skills-small.webp"><img src="assets/text-skills.webp" width="820" alt="What I work with"></picture></h3>
 
