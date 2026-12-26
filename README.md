@@ -1,4 +1,4 @@
-<a href="https://savithor.ir"><img src="assets/banner.webp" width="100%" alt="Savithor: Amir Eisaei, React developer"></a>
+<a href="https://savithor.ir"><img src="assets/header.webp" width="100%" alt="Savithor: Amir Eisaei, React developer"></a>
 
 I build web apps, browser games and Chrome extensions with React and TypeScript, in English and in Persian (right to left). I'm based in Gorgan, Iran, I work remotely, and I'm available for new projects.
 
@@ -16,12 +16,12 @@ I build web apps, browser games and Chrome extensions with React and TypeScript,
 Most of my code is in private repositories, but you can try every project here: click a card to open it.
 
 <p align="center">
-<a href="https://an1me.ir"><img src="assets/an1me.webp" width="408" alt="An1me Verse: anime characters, wallpapers and news, plus a turn-based battle game with 62 fighters. React 19, TypeScript, Zustand, PWA."></a>
-<a href="https://netscope.savithor.ir"><img src="assets/netscope.webp" width="408" alt="NetScope: a network dashboard with live latency, speed tests and history. React, Vite, Recharts, Vitest."></a>
-<a href="https://owl.savithor.ir"><img src="assets/owl.webp" width="408" alt="OWL: a Chrome extension that gives you a calm New Tab page, with themes, wallpapers and 30+ fonts. React, TypeScript, Manifest V3."></a>
-<a href="https://linkspace.savithor.ir"><img src="assets/linkspace.webp" width="408" alt="LinkSpace: a bookmark manager for Chrome that keeps everything on your own device. React, TypeScript, Manifest V3, Dexie."></a>
-<a href="https://keyvault.savithor.ir"><img src="assets/keyvault.webp" width="408" alt="KeyVault: an offline password manager. Your vault is encrypted in the browser. React, TypeScript, Web Crypto, Argon2id."></a>
-<a href="https://github.com/savithor/TDM-Releases/releases/latest"><img src="assets/tdm.webp" width="408" alt="Thunder Download Manager: a download manager for Windows, with video, torrents and a Chrome extension. Electron, JavaScript, Manifest V3."></a>
+<a href="https://an1me.ir"><img src="assets/card-an1me.webp" width="408" alt="An1me Verse: anime characters, wallpapers and news, plus a turn-based battle game with 62 fighters. React 19, TypeScript, Zustand, PWA."></a>
+<a href="https://netscope.savithor.ir"><img src="assets/card-netscope.webp" width="408" alt="NetScope: a network dashboard with live latency, speed tests and history. React, Vite, Recharts, Vitest."></a>
+<a href="https://owl.savithor.ir"><img src="assets/card-owl.webp" width="408" alt="OWL: a Chrome extension that gives you a calm New Tab page, with themes, wallpapers and 30+ fonts. React, TypeScript, Manifest V3."></a>
+<a href="https://linkspace.savithor.ir"><img src="assets/card-linkspace.webp" width="408" alt="LinkSpace: a bookmark manager for Chrome that keeps everything on your own device. React, TypeScript, Manifest V3, Dexie."></a>
+<a href="https://keyvault.savithor.ir"><img src="assets/card-keyvault.webp" width="408" alt="KeyVault: an offline password manager. Your vault is encrypted in the browser. React, TypeScript, Web Crypto, Argon2id."></a>
+<a href="https://github.com/savithor/TDM-Releases/releases/latest"><img src="assets/card-tdm.webp" width="408" alt="Thunder Download Manager: a download manager for Windows, with video, torrents and a Chrome extension. Electron, JavaScript, Manifest V3."></a>
 </p>
 
 More projects, with screenshots and videos, are at [savithor.ir/projects](https://savithor.ir/projects).
