@@ -64,7 +64,7 @@ More projects, with screenshots and videos, are at [savithor.ir/projects](https:
 
 ## What I work with
 
-| | |
+| Area | Tools |
 | --- | --- |
 | **Frontend** | React, TypeScript, JavaScript, HTML, CSS |
 | **Backend and data** | Node.js, Express, PHP, Laravel, MySQL, IndexedDB |
