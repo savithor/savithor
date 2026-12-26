@@ -1,19 +1,15 @@
-<a href="https://savithor.ir"><img src="assets/header.webp" width="100%" alt="Savithor: Amir Eisaei, React developer"></a>
+<p align="center"><a href="https://savithor.ir"><img src="assets/header.webp" width="812" alt="Savithor: Amir Eisaei, React developer"></a></p>
 
-I build web apps, browser games and Chrome extensions with React and TypeScript, in English and in Persian (right to left). I'm based in Gorgan, Iran, I work remotely, and I'm available for new projects.
+<p align="center"><picture><source media="(max-width: 767px)" srcset="assets/text-intro-small.webp"><img src="assets/text-intro.webp" width="820" alt="I build web apps, browser games and Chrome extensions with React and TypeScript, in English and in Persian (right to left). I'm based in Gorgan, Iran, I work remotely, and I'm available for new projects. سلام، من امیرم. با React وب‌اپ، بازی و افزونه‌ی کروم می‌سازم، به فارسی و انگلیسی."></picture></p>
 
-<p dir="rtl">سلام، من امیرم. با React وب‌اپ، بازی و افزونه‌ی کروم می‌سازم، به فارسی و انگلیسی.</p>
-
-<p>
+<p align="center">
 <a href="https://savithor.ir"><img src="assets/link-site.webp" width="150" alt="savithor.ir"></a>
 <a href="mailto:savithordev@gmail.com"><img src="assets/link-email.webp" width="150" alt="Email"></a>
 <a href="https://t.me/AE728"><img src="assets/link-telegram.webp" width="150" alt="Telegram"></a>
 <a href="https://www.instagram.com/savithordev/"><img src="assets/link-instagram.webp" width="150" alt="Instagram"></a>
 </p>
 
-## Projects
-
-Most of my code is in private repositories, but you can try every project here: click a card to open it.
+<h3 align="center"><picture><source media="(max-width: 767px)" srcset="assets/text-projects-small.webp"><img src="assets/text-projects.webp" width="820" alt="Projects. Most of my code is in private repositories, but you can try every project here: click a card to open it."></picture></h3>
 
 <p align="center">
 <a href="https://an1me.ir"><img src="assets/project-an1me.webp" width="408" alt="An1me Verse: anime characters, wallpapers and news, plus a turn-based battle game with 62 fighters. React 19, TypeScript, Zustand, PWA."></a>
@@ -24,9 +20,9 @@ Most of my code is in private repositories, but you can try every project here: 
 <a href="https://github.com/savithor/TDM-Releases/releases/latest"><img src="assets/project-tdm.webp" width="408" alt="Thunder Download Manager: a download manager for Windows, with video, torrents and a Chrome extension. Electron, JavaScript, Manifest V3."></a>
 </p>
 
-More projects, with screenshots and videos, are at [savithor.ir/projects](https://savithor.ir/projects).
+<p align="center"><a href="https://savithor.ir/projects"><picture><source media="(max-width: 767px)" srcset="assets/text-more-small.webp"><img src="assets/text-more.webp" width="820" alt="More projects, with screenshots and videos, are at savithor.ir/projects"></picture></a></p>
 
-## What I work with
+<h3 align="center"><picture><source media="(max-width: 767px)" srcset="assets/text-skills-small.webp"><img src="assets/text-skills.webp" width="820" alt="What I work with"></picture></h3>
 
 <p align="center">
 <img src="assets/skills-frontend.webp" width="408" alt="Frontend: React, TypeScript, JavaScript, HTML, CSS">
